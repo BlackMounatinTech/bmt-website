@@ -1,0 +1,28 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+  <meta name="robots" content="noindex,nofollow,noarchive">
+  <meta name="description" content="A short overview from Michael before your booked Zoom call.">
+  <meta name="theme-color" content="#08090b">
+  <title>Before our Zoom call | Black Mountain Technologies</title>
+  <link rel="stylesheet" href="player.css?v=20261214">
+</head>
+<body>
+  <header><img src="/assets/logo-mountains.png" alt="" width="28" height="28"><span>BLACK MOUNTAIN TECHNOLOGIES</span></header>
+  <main>
+    <div class="player" id="player">
+      <video id="video" controls playsinline preload="metadata" poster="assets/booking-poster.jpg" aria-label="Michael’s two-minute booking overview">
+        <source src="assets/booking-20261214.mp4" type="video/mp4">
+        <p><a href="assets/booking-20261214.mp4">Open the video</a></p>
+      </video>
+      <button class="play" id="play" type="button" aria-label="Play the two-minute video"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M8 4v16l13-8z"/></svg></button>
+    </div>
+    <div class="actions"><span id="hint">About two minutes · Tap to play</span><button id="fullscreen" type="button">Fullscreen</button></div>
+    <p class="reply">See you on the call. Need to change the time? Reply to your booking email.</p>
+    <p id="error" hidden>Having trouble playing? <a href="assets/booking-20261214.mp4">Open the video directly</a>.</p>
+  </main>
+  <script src="player.js?v=20261214" defer></script>
+</body>
+</html>

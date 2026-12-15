@@ -1,5 +1,6 @@
 User-agent: *
 Allow: /
 Disallow: /outreach/assets/
+Disallow: /booking-overview/assets/
 
 Sitemap: https://blackmountaintech.ca/sitemap.xml
