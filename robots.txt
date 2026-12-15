@@ -1,4 +1,5 @@
 User-agent: *
 Allow: /
+Disallow: /outreach/assets/
 
 Sitemap: https://blackmountaintech.ca/sitemap.xml
