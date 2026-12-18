@@ -13,7 +13,19 @@ body{background:#f4f6f6;color:#18262b}header,footer{background:#10181e}nav{paddi
 <p>This does take time. It might take 45, 60 or 90 minutes to really sit down, stare at a wall and envision how the job is going to go.</p>
 <p>But it’s important that you understand how the job will unfold as it progresses. As you walk through it in your head, you’ll be able to spot mistakes or things that could happen before you’re actually dealing with them on site.</p>
 <p>It’s a great way to prevent problems and help the job go smoothly.</p>
-<p>When you get to site on Monday morning, you’re already aware of what Monday and Tuesday are going to look like, because you’ve sat down, planned it out and envisioned it.</p></main><div class="page-controls"><a class="back" href="quoting-your-first-job.html">Back</a><a class="btn" href="outro.html">Next · Outro & next steps</a></div><div id="fly"></div><script>const form=document.querySelector('form'),out=document.querySelector('output');if(form){
+<p>When you get to site on Monday morning, you’re already aware of what Monday and Tuesday are going to look like, because you’ve sat down, planned it out and envisioned it.</p><h3 id="time-allowance">Step Two — Give Yourself More Time Than You Think</h3>
+<p>For your first couple of jobs, before you really get the hang of it, assume the job will take you 50% longer than you think it will.</p>
+<p>Shit inevitably goes wrong on jobs. That’s just the way it is in construction. The weather gets fucked up, something gets delayed, your equipment doesn’t show up, or an employee doesn’t turn up on site one day.</p>
+<p>I always plan for 30 to 50% longer than I think it’s going to take. I’m naturally very optimistic, and that has burned me in the past.</p>
+<p>Give yourself enough time to complete the project within a reasonable timeframe. If you get it done quicker, you look like a superhero too.</p>
+<p>This goes back to <a href="quoting-your-first-job.html#time-allowance">quoting the job</a> as well. Think about that extra time when working out your costs and the timeframe you give the customer.</p>
+<h3>Step Three — Act Like a Business Owner</h3>
+<p>Show up on time. Make sure your truck is clean, you’re professional, and you’re wearing clean clothes. Don’t show up in ripped clothes.</p>
+<p>Act like you’re a business owner. Be professional in front of your client. You now have a construction company, and it’s your duty to be as professional and nice as possible when servicing them.</p>
+<p>They’re giving you their hard-earned money, and they’re making your dream come true.</p>
+<p><strong>Do the best fucking work of your life.</strong></p>
+<p>Think back to when you had to wake up at the crack ass of dawn and drive into that shitty job you really didn’t want to do. It could have even been a good job, but now you’re doing this for yourself.</p>
+<p><strong>This is game time. You’re in the arena now.</strong></p></main><div class="page-controls"><a class="back" href="quoting-your-first-job.html">Back</a><a class="btn" href="outro.html">Next · Outro & next steps</a></div><div id="fly"></div><script>const form=document.querySelector('form'),out=document.querySelector('output');if(form){
 ['Hours','Hourly pay','Materials','Fuel and disposal','Equipment and other costs','Overhead per job','Target profit','Price already promised'].forEach((s,i)=>{form.insertAdjacentHTML('beforeend','<label>'+s+'<input type=number min=0 step=any required value='+[5,35,72,33,0,40,80,400][i]+'></label>')});
 function update(){if(!form.checkValidity()){out.textContent='Enter a nonnegative number in every field.';return}let [h,r,m,f,e,o,p,q]=Array.from(form.elements,x=>x.valueAsNumber),c=h*r+m+f+e+o;out.innerText='Cost $'+c.toFixed(2)+'\nQuote before tax $'+(c+p).toFixed(2)+'\nProfit at promised price $'+(q-c).toFixed(2)}
 form.oninput=update;form.onsubmit=e=>e.preventDefault();update();
