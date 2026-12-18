@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1080" height="1920" viewBox="0 0 1080 1920">
+<rect width="1080" height="1920" fill="#10181e"/>
+<path d="M-200 1700 400 730l400 620 240-350 440 700" fill="none" stroke="#1b2b35" stroke-width="100"/>
+<path d="M90 280 180 150l50 74 30-40 70 96h-52l-20-30-30 38-48-72-40 64Z" fill="#ffbf42"/>
+<text x="90" y="355" fill="#d0dce1" font-family="Arial,sans-serif" font-size="31" font-weight="700" letter-spacing="3">BLACK MOUNTAIN</text>
+<text x="90" y="405" fill="#d0dce1" font-family="Arial,sans-serif" font-size="31" font-weight="700" letter-spacing="3">EDUCATION</text>
+<rect x="90" y="620" width="90" height="8" rx="4" fill="#ffbf42"/>
+<text x="90" y="750" fill="#fff" font-family="Arial,sans-serif" font-size="94" font-weight="700" letter-spacing="-3"><tspan x="90">How to start</tspan><tspan x="90" dy="112">a construction</tspan><tspan x="90" dy="112" fill="#ffbf42">company.</tspan></text>
+<text x="90" y="1180" fill="#c5d2d6" font-family="Arial,sans-serif" font-size="36"><tspan x="90">Your free guide to getting started.</tspan></text>
+<circle cx="540" cy="1430" r="90" fill="#ffbf42"/>
+<path d="m518 1386 67 44-67 44Z" fill="#10181e"/>
+<text x="540" y="1580" text-anchor="middle" fill="#fff" font-family="Arial,sans-serif" font-size="32" font-weight="700">WATCH THE INTRODUCTION</text>
+<text x="90" y="1770" fill="#fff" font-family="Arial,sans-serif" font-size="35" font-weight="700">MICHAEL MACKRELL</text>
+<text x="90" y="1825" fill="#aebfc6" font-family="Arial,sans-serif" font-size="29">Founder · Black Mountain Dirt Works</text>
+</svg>
