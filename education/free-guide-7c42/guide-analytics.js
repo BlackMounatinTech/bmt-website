@@ -3,7 +3,7 @@
   'use strict';
   if (window.bmtGuideAnalyticsInstalled || navigator.globalPrivacyControl || navigator.doNotTrack === '1') return;
   window.bmtGuideAnalyticsInstalled = true;
-  const pages = ['index','starting-your-business','getting-your-first-customer','meeting-your-first-customer','quoting-your-first-job','completing-your-first-job','outro'];
+  const pages = ['index','starting-your-business','getting-your-first-customer','meeting-your-first-customer','quoting-your-first-job','completing-your-first-job','outro','next-steps'];
   const slug = location.pathname.split('/').pop().replace(/\.html$/, '') || 'index';
   const step = pages.indexOf(slug);
   if (step < 0 || typeof window.gtag !== 'function') return;
@@ -12,7 +12,7 @@
     guide_chapter: slug, guide_step: step, page_path: location.pathname, ...params
   });
   emit('guide_chapter_view');
-  if (slug === 'outro') emit('guide_next_steps_reached');
+  if (slug === 'next-steps') emit('guide_next_steps_reached');
   const main = document.querySelector('main');
   const headings = [...(main?.querySelectorAll('h2,h3') || [])];
   const sections = headings.map((node, i) => ({node, id: `${slug}:${i + 1}-${node.textContent.toLowerCase().replace(/[^a-z0-9]+/g, '-').replace(/-$/, '')}`.slice(0, 100)}));
@@ -64,7 +64,7 @@
     emit('guide_navigation', {resource_name: target, placement: link.closest('.page-controls') ? 'next_back' : link.closest('.course-map') ? 'chapter_menu' : 'lesson_link'});
   });
   videos.forEach((video, i) => {
-    const label = slug === 'index' ? 'intro' : slug === 'outro' ? 'outro' : `video_${i+1}`;
+    const label = slug === 'index' ? 'intro' : slug === 'next-steps' ? 'outro' : `video_${i+1}`;
     let started = false; const marks = new Set();
     video.addEventListener('play', () => { if (!started) {started = true; emit('guide_video_start', {resource_name: label});} });
     video.addEventListener('timeupdate', () => {

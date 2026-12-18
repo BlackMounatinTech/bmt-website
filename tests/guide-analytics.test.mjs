@@ -23,7 +23,7 @@ f.docListeners['form:focusin']();f.docListeners['form:focusin']();assert.equal(f
 f.docListeners['bmt:guide_interest']({detail:{status:'error',email:'private@example.com'}});assert.equal(f.events.some(e=>e[1]==='guide_opt_in_success'),false);
 f.docListeners['bmt:guide_interest']({detail:{status:'success',email:'private@example.com'}});assert.equal(f.events.filter(e=>e[1]==='guide_opt_in_success').length,1);assert(!JSON.stringify(f.events).includes('private@example.com'));
 assert.equal(fixture({privacy:true}).events.length,0);assert.equal(fixture({focused:false}).events.filter(e=>e[1]==='guide_active_time').length,0);
-assert.equal(fixture({slug:'outro'}).events.filter(e=>e[1]==='guide_next_steps_reached').length,1);
+assert.equal(fixture({slug:'next-steps'}).events.filter(e=>e[1]==='guide_next_steps_reached').length,1);
 const success=readFileSync(new URL('../education/free-guide-7c42/interest.js',import.meta.url),'utf8');assert(success.indexOf("if(!response.ok||!data.ok)throw")<success.indexOf("status:'success'"));
-for(const name of ['index','starting-your-business','getting-your-first-customer','meeting-your-first-customer','quoting-your-first-job','completing-your-first-job','outro']){const html=readFileSync(new URL(`../education/free-guide-7c42/${name}.html`,import.meta.url),'utf8');assert.equal((html.match(/src="\/analytics.js"/g)||[]).length,1);assert.equal((html.match(/src="guide-analytics.js"/g)||[]).length,1);}
-console.log('PASS guide events, idle/hidden timing, video seeking, opt-in outcomes, privacy, and all seven page tags');
+for(const name of ['index','starting-your-business','getting-your-first-customer','meeting-your-first-customer','quoting-your-first-job','completing-your-first-job','outro','next-steps']){const html=readFileSync(new URL(`../education/free-guide-7c42/${name}.html`,import.meta.url),'utf8');assert.equal((html.match(/src="\/analytics.js"/g)||[]).length,1);assert.equal((html.match(/src="guide-analytics.js"/g)||[]).length,1);}
+console.log('PASS guide events, idle/hidden timing, video seeking, opt-in outcomes, privacy, and all eight page tags');
