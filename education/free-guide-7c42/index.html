@@ -18,4 +18,4 @@ function update(){if(!form.checkValidity()){out.textContent='Enter a nonnegative
 form.oninput=update;form.onsubmit=e=>e.preventDefault();update();
 }
 if(document.querySelector('#printBtn'))document.querySelector('#printBtn').onclick=()=>{document.querySelector('#fly').textContent=document.querySelector('#copy').value;document.body.classList.add('print');window.print()};window.onafterprint=()=>document.body.classList.remove('print')
-</script></html>
+</script><script src="/analytics.js" defer></script><script src="guide-analytics.js" defer></script></html>
